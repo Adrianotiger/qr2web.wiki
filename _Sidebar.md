@@ -1,6 +1,6 @@
 [Download App](download/)
 
 Developing:
-- Accepted protocols
-- Scan to webpage
-- Scan to javascript
+- [Accepted protocols](protocols)
+- [Scan to webpage](towebpage)
+- [Scan to JavaScript](tojavascript)
