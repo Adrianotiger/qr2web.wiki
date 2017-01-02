@@ -2,5 +2,5 @@
 
 Developing:
 - [Accepted protocols](protocols)
-- [Scan to webpage](towebpage)
-- [Scan to JavaScript](tojavascript)
+- [Scan to webpage](Scan-to-Webpage)
+- [Scan to JavaScript](Scan-to-Javascript)
