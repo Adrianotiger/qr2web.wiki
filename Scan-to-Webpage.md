@@ -4,7 +4,7 @@ Here a simple example:
     <html>
     <body>
     <script>
-      function onscan(barcode) {alert("Parsed code: " + barcode);}
+      function onQR2WebCodeScan(barcode) {alert("Parsed code: " + barcode);}
     </script>
     <a href="qr2web:/">SCAN</a>
     </body>
